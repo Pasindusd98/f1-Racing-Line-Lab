@@ -19,8 +19,8 @@
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/racing-line-lab.git
-cd racing-line-lab
+git clone https://github.com/Pasindusd98/f1-Racing-Line-Lab.git
+cd f1-Racing-Line-Lab
 python -m venv .venv
 ```
 
