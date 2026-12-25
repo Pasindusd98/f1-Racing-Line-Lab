@@ -1,0 +1,5 @@
+gymnasium==1.1.1
+numpy
+stable-baselines3
+pygame
+scipy
